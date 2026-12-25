@@ -1,0 +1,5 @@
+node_modules/
+dist/
+dist-agent/
+agent/patchwork-agent*
+agent/.patchwork-agent.json

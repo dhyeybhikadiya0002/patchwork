@@ -1,0 +1,23 @@
+{
+  "name": "patchwork",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A small RMM for managed service providers: Go agent, patch rings with approval and maintenance windows, monitors and alerts.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "start": "node --experimental-strip-types server/server.ts",
+    "serve": "npm run build && npm start",
+    "agent": "cd agent && go build -o ../dist-agent/patchwork-agent .",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.2",
+    "typescript": "5.6.3",
+    "vite": "5.4.11",
+    "vitest": "2.1.8"
+  },
+  "license": "MIT"
+}
